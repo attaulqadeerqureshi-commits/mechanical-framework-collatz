@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite it using the metadata below."
+authors:
+  - family-names: "Qureshi"
+    given-names: "Attaulqadeer"
+title: "The Mechanics of the Collatz-Tree and the Principle of Complete Manifold Encapsulation"
+version: 1.0
+doi: 10.5281/zenodo.24725763
+date-released: 2026-12-01
+url: "https://doi.org/10.5281/zenodo.24725763"
