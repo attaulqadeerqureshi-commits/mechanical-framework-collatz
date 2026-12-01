@@ -24,7 +24,7 @@ This paper establishes a volumetric field topology treating the Collatz ($3x + 1
 If you reference this work, please use the following BibTeX entry:
 
 ```bibtex
-@misc{qureshi2026arithmetic,
+@misc{qureshi2026mechanical,
   author       = {Qureshi, Attaulqadeer},
   title        = {The Mechanics of the Collatz-Tree and the Principle of Complete Manifold Encapsulation},
   year         = {2026},
