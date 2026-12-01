@@ -1,1 +1,1 @@
-# arithmetic-framework-riemann-goldbach
+# mechanical-framework-collatz
