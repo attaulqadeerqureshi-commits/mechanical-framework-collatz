@@ -7,23 +7,18 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
 
-% --- REQUIRED PACKAGES FOR YOUR PREAMBLE ---
-% Ensure these two lines are near the top of your document with your other packages:
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, positioning, calc}
 
-% Background color for listings code
 \usepackage{listings}
 \usepackage{xcolor}
 \definecolor{backcolour}{rgb}{0.97,0.95,0.95}
-% Apply globally
 \lstset{
     backgroundcolor=\color{backcolour},
     basicstyle=\ttfamily\small,
     frame=single % adds a border
 }
 
-% Theorem environments stay exactly the same
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \theoremstyle{definition}
@@ -43,7 +38,7 @@ This paper establishes a volumetric field topology treating the Collatz (\(3x + 
 \end{abstract}
 
 % =========================================================================
-% SECTION 1: THE INTRODUCTION
+% SECTION 1
 % =========================================================================
 \section{Related Work}
 The structural complexity of the $3x+1$ problem has historically been analyzed through the lens of individual integer trajectories and stochastic processes. Significant foundational overviews by Lagarias~\cite{lagarias1985} establish that the accelerated mappings under modular arithmetic show pseudo-random behavior across global manifolds. More recently, Tao~\cite{tao2022} advanced the ergodic boundary of the problem by proving via logarithmic density metrics that almost all orbits attain almost bounded values. Furthermore, the framing of state transitions as rigid automata tracking networks mirrors concepts found in automated sequence theory by Allouche and Shallit~\cite{allouche2003}. While these classical frameworks approach convergence from an outside-in statistical probability angle, this paper differs fundamentally by treating the entire natural number field as a deterministic, globally constrained volumetric routing topology.
@@ -393,7 +388,6 @@ int main()
 }
 \end{lstlisting}
 
-%\nocite{*} <-- Forces LaTeX to pull ALL keys from references.bib
 \bibliographystyle{plain}
 \bibliography{references.bib}
 
