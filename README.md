@@ -2,7 +2,7 @@
 
 **Author:** Qureshi Attaulqadeer (Independent Researcher)  
 **Contact:** attaulqadeerqureshi@gmail.com  
-**DOI:** `10.5281/zenodo.XXXXXXX` *(Update after Zenodo release)*
+**DOI:** 10.5281/zenodo.24725763
 
 ---
 
@@ -31,8 +31,8 @@ If you reference this work, please use the following BibTeX entry:
   month        = {dec},
   publisher    = {Zenodo},
   version      = {v1.0},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://doi.org}
+  doi          = {10.5281/zenodo.24725763},
+  url          = {https://doi.org/10.5281/zenodo.24725763}
 }
 ```
 
