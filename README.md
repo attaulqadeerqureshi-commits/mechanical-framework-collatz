@@ -34,6 +34,6 @@ If you reference this work, please use the following BibTeX entry:
   publisher    = {Zenodo},
   version      = {v1.0.1},
   doi          = {10.5281/zenodo.24735288},
-  url          = {https://doi.org}
+  url          = {https://doi.org/10.5281/zenodo.24735288}
 }
 ```
