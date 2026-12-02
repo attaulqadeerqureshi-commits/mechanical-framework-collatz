@@ -1,4 +1,4 @@
-cff-version: 1.2.1
+cff-version: 1.2.0
 message: "If you reference this work, please cite it using the metadata below."
 authors:
   - family-names: "Qureshi"
@@ -6,6 +6,6 @@ authors:
     orcid: "https://orcid.org/0009-0001-1791-1359"
 title: "The Mechanics of the Collatz-Tree and the Principle of Complete Manifold Encapsulation"
 version: 1.0.1
-doi:
+doi: 10.5281/zenodo.24735288
 date-released: 2026-12-01
-url:
+url: https://doi.org/10.5281/zenodo.24735288
