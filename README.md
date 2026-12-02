@@ -1,10 +1,10 @@
 # The Mechanics of the Collatz-Tree and the Principle of Complete Manifold Encapsulation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725763.svg)](https://doi.org/10.5281/zenodo.24725763)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734505.svg)](https://doi.org/10.5281/zenodo.24734505)
 
 **Author:** Qureshi Attaulqadeer (Independent Researcher)  
 **Contact:** attaulqadeerqureshi@gmail.com  
-**DOI:** 10.5281/zenodo.24725763
+**DOI:** 10.5281/zenodo.24734505
 
 ---
 
@@ -32,9 +32,9 @@ If you reference this work, please use the following BibTeX entry:
   year         = {2026},
   month        = {dec},
   publisher    = {Zenodo},
-  version      = {v1.0},
-  doi          = {10.5281/zenodo.24725763},
-  url          = {https://doi.org/10.5281/zenodo.24725763}
+  version      = {v1.1},
+  doi          = {10.5281/zenodo.24734505},
+  url          = {https://doi.org/10.5281/zenodo.24734505}
 }
 ```
 
